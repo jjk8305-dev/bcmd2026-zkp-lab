@@ -1,0 +1,21 @@
+# Rust / Cargo
+zkp/target/
+
+# Node.js / Hardhat
+contracts/node_modules/
+contracts/artifacts/
+contracts/cache/
+contracts/typechain-types/
+
+# 생성 파일 (cargo run 후 자동 생성됨)
+# proof.json 과 vk.json 은 예시값으로 포함
+# contracts/proof.json
+# contracts/vk.json
+
+# 환경 설정
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
